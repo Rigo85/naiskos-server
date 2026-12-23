@@ -94,6 +94,7 @@ Comandos:
 | Comando | Función |
 | --- | --- |
 | `npm run build` | Compilar TypeScript en `dist/` |
+| `npm run build:release` | Compilar para despliegue: audita el lockfile completo, bloquea alertas altas o críticas y errores del registro, y valida tipos antes de compilar. |
 | `npm run typecheck` | Validar tipos sin emitir archivos |
 | `npm test` | Pruebas unitarias y de integración aislada |
 | `npm run migrate` | Aplicar migraciones con el entorno ya cargado |
